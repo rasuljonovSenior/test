@@ -1,0 +1,15 @@
+:root {
+  --systemorange-light: rgba(255, 149, 0, 1);
+  --foreground: rgba(255, 255, 255, 1);
+  --container: rgba(15, 15, 15, 1);
+  --text-solid: rgba(255, 255, 255, 1);
+  --brand: rgba(254, 89, 0, 1);
+  --basewhite: rgba(255, 255, 255, 1);
+  --background: rgba(6, 5, 3, 1);
+  --text-tiny-font-family: "Inter", Helvetica;
+  --text-tiny-font-weight: 400;
+  --text-tiny-font-size: 12px;
+  --text-tiny-letter-spacing: 0px;
+  --text-tiny-line-height: 16px;
+  --text-tiny-font-style: normal;
+}
